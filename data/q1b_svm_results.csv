@@ -1,0 +1,43 @@
+SNR,Feature,Accuracy
+0,Kurtosis,0.615
+0,Skewness,0.615
+0,Rising Time,0.7975
+0,RMS Delay Spread,0.885
+0,Rician K-Factor,0.6425
+0,All Five Features,0.8875
+5,Kurtosis,0.845
+5,Skewness,0.8425
+5,Rising Time,0.83
+5,RMS Delay Spread,0.9
+5,Rician K-Factor,0.88
+5,All Five Features,0.9775
+10,Kurtosis,0.935
+10,Skewness,0.935
+10,Rising Time,0.8125
+10,RMS Delay Spread,0.93
+10,Rician K-Factor,0.9675
+10,All Five Features,0.9925
+15,Kurtosis,0.945
+15,Skewness,0.9475
+15,Rising Time,0.83
+15,RMS Delay Spread,0.9725
+15,Rician K-Factor,0.9725
+15,All Five Features,0.9975
+20,Kurtosis,0.945
+20,Skewness,0.945
+20,Rising Time,0.83
+20,RMS Delay Spread,0.9825
+20,Rician K-Factor,0.98
+20,All Five Features,0.9975
+25,Kurtosis,0.9525
+25,Skewness,0.9525
+25,Rising Time,0.825
+25,RMS Delay Spread,0.9825
+25,Rician K-Factor,0.9825
+25,All Five Features,1.0
+30,Kurtosis,0.95
+30,Skewness,0.9475
+30,Rising Time,0.825
+30,RMS Delay Spread,0.9875
+30,Rician K-Factor,0.9825
+30,All Five Features,1.0
